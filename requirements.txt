@@ -1,0 +1,5 @@
+pennylane>=0.38
+numpy
+pandas
+scikit-learn
+matplotlib

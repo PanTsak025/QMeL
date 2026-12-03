@@ -1,0 +1,261 @@
+{
+  "task": "Mirai_vs_Benign",
+  "positive": "Mirai",
+  "negative": "Benign",
+  "y": "+1 attack / -1 benign",
+  "features_kept": [
+    "Header_Length",
+    "Protocol Type",
+    "Time_To_Live",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "IAT"
+  ],
+  "log1p_applied": [
+    "Protocol Type",
+    "Time_To_Live",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "IAT"
+  ],
+  "negative_IAT_clipped": true,
+  "window_artefacts_excluded": true,
+  "shortcut_features_flagged": [
+    "ack_flag_number"
+  ],
+  "shortcuts_dropped": false,
+  "mRMR_ranking": [
+    "TCP",
+    "Header_Length",
+    "Max",
+    "AVG",
+    "HTTPS",
+    "Protocol Type",
+    "Time_To_Live",
+    "IAT",
+    "Std",
+    "psh_flag_number",
+    "Min",
+    "UDP"
+  ],
+  "mRMR_top_4": [
+    "TCP",
+    "Header_Length",
+    "Max",
+    "AVG"
+  ],
+  "QMeL_greedy_top_4": [
+    "TCP",
+    "Header_Length",
+    "IAT",
+    "HTTPS"
+  ],
+  "QMeL_greedy_steps": [
+    {
+      "feature_idx": 18,
+      "D_hs_train": 1.5929671092306001,
+      "D_hs_val": 1.5677643751843442,
+      "tr_rho2": 0.9875615390616079,
+      "tr_sigma2": 0.8541828320603543,
+      "tr_rho_sigma": 0.12438863094568113,
+      "feature": "TCP"
+    },
+    {
+      "feature_idx": 0,
+      "D_hs_train": 1.569166899778426,
+      "D_hs_val": 1.5565173149510996,
+      "tr_rho2": 0.9368907170207832,
+      "tr_sigma2": 0.78333453644605,
+      "tr_rho_sigma": 0.07552917684420356,
+      "feature": "Header_Length"
+    },
+    {
+      "feature_idx": 28,
+      "D_hs_train": 1.4915991032284521,
+      "D_hs_val": 1.4491156352431485,
+      "tr_rho2": 0.9363044391247086,
+      "tr_sigma2": 0.6542126550021782,
+      "tr_rho_sigma": 0.04945899544921742,
+      "feature": "IAT"
+    },
+    {
+      "feature_idx": 14,
+      "D_hs_train": 1.3546601472685789,
+      "D_hs_val": 1.3442771419972233,
+      "tr_rho2": 0.934941486713057,
+      "tr_sigma2": 0.4880411097589785,
+      "tr_rho_sigma": 0.03416122460172832,
+      "feature": "HTTPS"
+    }
+  ],
+  "angle_range_1_99_percentile": {
+    "Header_Length": [
+      0.0,
+      35.6
+    ],
+    "Protocol Type": [
+      1.9459101490553132,
+      3.8712010109078907
+    ],
+    "Time_To_Live": [
+      4.018183201256536,
+      5.4510384535657
+    ],
+    "Rate": [
+      3.413888373682147,
+      9.664677968351064
+    ],
+    "fin_flag_number": [
+      0.0,
+      0.09531017980432487
+    ],
+    "syn_flag_number": [
+      0.0,
+      0.09531017980432487
+    ],
+    "rst_flag_number": [
+      0.0,
+      0.009950330853168083
+    ],
+    "psh_flag_number": [
+      0.0,
+      0.4054651081081644
+    ],
+    "ack_flag_number": [
+      0.0,
+      0.6931471805599453
+    ],
+    "ece_flag_number": [
+      0.0,
+      0.0
+    ],
+    "cwr_flag_number": [
+      0.0,
+      0.0
+    ],
+    "ack_count": [
+      0.0,
+      2.3978952727983707
+    ],
+    "syn_count": [
+      0.0,
+      1.0986122886681096
+    ],
+    "HTTP": [
+      0.0,
+      0.6931471805599453
+    ],
+    "HTTPS": [
+      0.0,
+      0.6931471805599453
+    ],
+    "DNS": [
+      0.0,
+      0.26236426446749106
+    ],
+    "SSH": [
+      0.0,
+      0.09531017980432487
+    ],
+    "IRC": [
+      0.0,
+      0.0
+    ],
+    "TCP": [
+      0.0,
+      0.6931471805599453
+    ],
+    "UDP": [
+      0.0,
+      0.6931471805599453
+    ],
+    "DHCP": [
+      0.0,
+      0.009950330853168083
+    ],
+    "ARP": [
+      0.0,
+      0.18232155679395462
+    ],
+    "ICMP": [
+      0.0,
+      0.09531017980432487
+    ],
+    "IGMP": [
+      0.0,
+      0.0
+    ],
+    "Min": [
+      4.007333185232471,
+      7.323170717943469
+    ],
+    "Max": [
+      4.204692619390966,
+      9.077380244719953
+    ],
+    "AVG": [
+      4.204692619390966,
+      7.776451132048608
+    ],
+    "Std": [
+      0.0,
+      7.858702986751124
+    ],
+    "IAT": [
+      6.808752478820023e-05,
+      0.036209968062547324
+    ]
+  },
+  "sizes": {
+    "train_candidates": 40000,
+    "val": 1000,
+    "test": 2000
+  },
+  "note": "X is cleaned and log-transformed but NOT scaled: fit scaling on your training subset only."
+}

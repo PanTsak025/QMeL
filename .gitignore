@@ -1,0 +1,23 @@
+# --- Dataset (never commit) -------------------------------------------
+# CIC-IoT-2023 folder with the 63 CSV files, wherever it sits in the repo
+CIC-IOT-2023/
+# common spelling variants of the same folder, just in case
+CIC-IoT-2023/
+CICIoT2023/
+cic-iot-2023/
+# any other raw data files or folders
+data/
+*.csv
+*.csv.gz
+*.zip
+*.parquet
+
+# --- Experiment outputs -----------------------------------------------
+results/
+
+# --- Python -----------------------------------------------------------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
