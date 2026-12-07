@@ -1,0 +1,276 @@
+{
+  "task": "Spoofing_vs_Benign",
+  "positive": "Spoofing",
+  "negative": "Benign",
+  "y": "+1 attack / -1 benign",
+  "features_kept": [
+    "Header_Length",
+    "Protocol Type",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "HTTP",
+    "DNS",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "IAT"
+  ],
+  "log1p_applied": [
+    "Protocol Type",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "HTTP",
+    "DNS",
+    "SSH",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "IAT"
+  ],
+  "negative_IAT_clipped": true,
+  "window_artefacts_excluded": true,
+  "shortcut_features_flagged": [],
+  "shortcuts_dropped": false,
+  "mRMR_ranking": [
+    "Max",
+    "Min",
+    "Std",
+    "AVG",
+    "Header_Length",
+    "TCP",
+    "Rate",
+    "Protocol Type",
+    "psh_flag_number",
+    "SSH",
+    "fin_flag_number",
+    "HTTP"
+  ],
+  "mRMR_top_8": [
+    "Max",
+    "Min",
+    "Std",
+    "AVG",
+    "Header_Length",
+    "TCP",
+    "Rate",
+    "Protocol Type"
+  ],
+  "QMeL_greedy_top_8": [
+    "Protocol Type",
+    "psh_flag_number",
+    "Rate",
+    "HTTP",
+    "Header_Length",
+    "SSH",
+    "TCP",
+    "fin_flag_number"
+  ],
+  "QMeL_greedy_steps": [
+    {
+      "feature_idx": 1,
+      "D_hs_train": 0.08820000000000006,
+      "D_hs_val": 0.127008,
+      "tr_rho2": 0.595048,
+      "tr_sigma2": 0.866368,
+      "tr_rho_sigma": 0.686608,
+      "feature": "Protocol Type"
+    },
+    {
+      "feature_idx": 6,
+      "D_hs_train": 0.10784110210088738,
+      "D_hs_val": 0.14558393011846404,
+      "tr_rho2": 0.45372978973215083,
+      "tr_sigma2": 0.7243924265752577,
+      "tr_rho_sigma": 0.5351405571032606,
+      "feature": "psh_flag_number"
+    },
+    {
+      "feature_idx": 2,
+      "D_hs_train": 0.12079823133861978,
+      "D_hs_val": 0.16885056478749505,
+      "tr_rho2": 0.3692842050124385,
+      "tr_sigma2": 0.6391568384645111,
+      "tr_rho_sigma": 0.44382140606916487,
+      "feature": "Rate"
+    },
+    {
+      "feature_idx": 10,
+      "D_hs_train": 0.12545791912221627,
+      "D_hs_val": 0.1828175158813533,
+      "tr_rho2": 0.30927210293783,
+      "tr_sigma2": 0.5640241724094279,
+      "tr_rho_sigma": 0.37391917811252084,
+      "feature": "HTTP"
+    },
+    {
+      "feature_idx": 0,
+      "D_hs_train": 0.12593121596480106,
+      "D_hs_val": 0.18370039296693685,
+      "tr_rho2": 0.28381323456575774,
+      "tr_sigma2": 0.5301770511499656,
+      "tr_rho_sigma": 0.3440295348754611,
+      "feature": "Header_Length"
+    },
+    {
+      "feature_idx": 12,
+      "D_hs_train": 0.11998953848241345,
+      "D_hs_val": 0.17003813581566474,
+      "tr_rho2": 0.28381323456575774,
+      "tr_sigma2": 0.512703844460499,
+      "tr_rho_sigma": 0.33826377027192167,
+      "feature": "SSH"
+    },
+    {
+      "feature_idx": 14,
+      "D_hs_train": 0.11384691450582107,
+      "D_hs_val": 0.1592010087625374,
+      "tr_rho2": 0.2529557041709014,
+      "tr_sigma2": 0.45723924456333126,
+      "tr_rho_sigma": 0.2981740171142058,
+      "feature": "TCP"
+    },
+    {
+      "feature_idx": 3,
+      "D_hs_train": 0.10447999840524824,
+      "D_hs_val": 0.1504107990813523,
+      "tr_rho2": 0.23888908407264814,
+      "tr_sigma2": 0.41236581903487957,
+      "tr_rho_sigma": 0.2733874523511397,
+      "feature": "fin_flag_number"
+    }
+  ],
+  "angle_range_1_99_percentile": {
+    "Header_Length": [
+      7.2,
+      48.8
+    ],
+    "Protocol Type": [
+      1.9459101490553132,
+      2.8903717578961645
+    ],
+    "Rate": [
+      3.0943022933656628,
+      12.508401643874743
+    ],
+    "fin_flag_number": [
+      0.0,
+      0.18232155679395462
+    ],
+    "syn_flag_number": [
+      0.0,
+      0.18232155679395462
+    ],
+    "rst_flag_number": [
+      0.0,
+      0.09531017980432487
+    ],
+    "psh_flag_number": [
+      0.0,
+      0.6418538861723948
+    ],
+    "ack_flag_number": [
+      0.0,
+      1.0
+    ],
+    "ece_flag_number": [
+      0.0,
+      0.0
+    ],
+    "cwr_flag_number": [
+      0.0,
+      0.0
+    ],
+    "HTTP": [
+      0.0,
+      0.6931471805599453
+    ],
+    "DNS": [
+      0.0,
+      0.33647223662121295
+    ],
+    "SSH": [
+      0.0,
+      0.09531017980432487
+    ],
+    "IRC": [
+      0.0,
+      0.0
+    ],
+    "TCP": [
+      0.0,
+      1.0
+    ],
+    "UDP": [
+      0.0,
+      0.6931471805599453
+    ],
+    "DHCP": [
+      0.0,
+      0.09531017980432487
+    ],
+    "ARP": [
+      0.0,
+      0.26236426446749106
+    ],
+    "ICMP": [
+      0.0,
+      0.18232155679395462
+    ],
+    "IGMP": [
+      0.0,
+      0.0
+    ],
+    "Min": [
+      3.8501476017100584,
+      7.323170717943469
+    ],
+    "Max": [
+      4.204692619390966,
+      9.077380244719953
+    ],
+    "AVG": [
+      4.14946386144318,
+      7.855467155531036
+    ],
+    "Std": [
+      0.0,
+      7.88197111257373
+    ],
+    "IAT": [
+      6.913876474464363e-06,
+      0.050573263721168465
+    ]
+  },
+  "sizes": {
+    "train_candidates": 40000,
+    "val": 1000,
+    "test": 2000
+  },
+  "note": "X is cleaned and log-transformed but NOT scaled: fit scaling on your training subset only."
+}
