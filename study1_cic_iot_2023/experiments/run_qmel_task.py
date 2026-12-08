@@ -55,7 +55,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, confusion_matrix, f1_score, roc_auc_score
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))  # repo root (shared qmel/)
 from qmel.embedding import EmbeddingConfig, gram, n_quantum_params  # noqa: E402
 from qmel.metric_learning import hs_terms  # noqa: E402
 

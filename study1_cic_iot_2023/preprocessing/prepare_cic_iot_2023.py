@@ -534,7 +534,7 @@ def main():
     sp = p.add_subparsers(dest="stage", required=True)
     for name in ("inventory", "dedup", "write", "task", "all"):
         s = sp.add_parser(name)
-        s.add_argument("--data", default="CIC-IOT-2023", help="folder with the 63 merged CSVs")
+        s.add_argument("--data", default="../data/CIC-IOT-2023", help="folder with the 63 merged CSVs")
         s.add_argument("--out", default="prepared")
         if name in ("task", "all"):
             s.add_argument("--attack", default="Mirai", choices=FAMILIES[1:])
