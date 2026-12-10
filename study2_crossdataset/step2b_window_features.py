@@ -119,7 +119,11 @@ def windows(d, w):
     # ICMP unreachable replies are flows FROM the probed host TO the scanner -> count them per destination
     un = d[d.icmp_unreach].assign(win=win[d.icmp_unreach]).groupby(["IPV4_DST_ADDR", "win"], observed=True).size()
     un.index = un.index.set_names(["IPV4_SRC_ADDR", "win"])
-    W["log_icmp_unreach_rcvd"] = np.log1p(un.reindex(W.index).fillna(0).to_numpy())
+        # align on plain (IP string, window) keys: robustness only (results unchanged); reindexing two categorical
+    # MultiIndexes with different code widths fails in recent pandas when there are few ICMP replies
+    plain = lambda ix: pd.MultiIndex.from_arrays([ix.get_level_values(0).astype(str), ix.get_level_values(1)])
+    un.index = plain(un.index)
+    W["log_icmp_unreach_rcvd"] = np.log1p(un.reindex(plain(W.index)).fillna(0).to_numpy())
     W["log_flows"] = np.log1p(W.flows)
     W["flows_per_s"] = W.flows / w
     W["dport_diversity"] = W.distinct_dports / W.flows

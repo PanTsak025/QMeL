@@ -1,0 +1,36 @@
+{
+  "csv": [
+    "/home/ptsak/Downloads/CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week1.csv",
+    "/home/ptsak/Downloads/CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week2.csv"
+  ],
+  "stitch_tol_ms": 1000,
+  "no_stitch": false,
+  "chunksize": 1000000,
+  "out": "prepared/NF-CIDDS-001.csv",
+  "files": [
+    {
+      "file": "CIDDS-001-internal-week1.csv",
+      "records": 8451520,
+      "responses_folded": 3839749,
+      "flows": 4611771,
+      "flows_Benign": 3578286,
+      "flows_dos": 624136,
+      "flows_VictimReply": 291063,
+      "flows_portScan": 114907,
+      "flows_pingScan": 2372,
+      "flows_bruteForce": 1007
+    },
+    {
+      "file": "CIDDS-001-internal-week2.csv",
+      "records": 10310733,
+      "responses_folded": 4646020,
+      "flows": 5664713,
+      "flows_Benign": 4365758,
+      "flows_dos": 850972,
+      "flows_VictimReply": 393030,
+      "flows_portScan": 50339,
+      "flows_bruteForce": 2886,
+      "flows_pingScan": 1728
+    }
+  ]
+}
